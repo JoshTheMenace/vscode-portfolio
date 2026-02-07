@@ -30,6 +30,10 @@ const sidebarTopItems = [
     Icon: GithubIcon,
     path: '/github',
   },
+  {
+    Icon: PencilIcon,
+    path: '/resume',
+  },
 ];
 
 const sidebarBottomItems = [
