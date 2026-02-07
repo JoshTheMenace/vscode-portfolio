@@ -1,0 +1,177 @@
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  min-height: 100%;
+}
+
+.container > * {
+  flex: 1;
+}
+
+.codePanel {
+  border-right: 1px solid var(--accent-color);
+  counter-reset: line;
+  font-size: 0.95rem;
+  line-height: 1.6rem;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  padding-right: 1rem;
+  overflow-y: auto;
+}
+
+.line::before {
+  content: counter(line);
+  counter-increment: line;
+  margin-right: 1rem;
+  color: grey;
+  display: inline-block;
+  width: 1.5rem;
+  text-align: right;
+}
+
+.key {
+  color: #9cdcfe;
+}
+
+.string {
+  color: #ce9178;
+}
+
+.number {
+  color: #b5cea8;
+}
+
+.comment {
+  color: #6a9955;
+  font-style: italic;
+}
+
+/* Resume card panel */
+.resumePanel {
+  overflow-y: auto;
+  padding: 0 1rem;
+}
+
+.resumeCard {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+  color: #e1e4e8;
+}
+
+.subtitle {
+  color: var(--accent-color);
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.section {
+  margin-bottom: 1.8rem;
+}
+
+.section h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.8rem;
+  color: #e1e4e8;
+  letter-spacing: 0.5px;
+}
+
+.entry {
+  margin-bottom: 0.8rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--accent-color);
+  margin-left: 0.25rem;
+}
+
+.entryTitle {
+  font-weight: 600;
+  color: #c9d1d9;
+  font-size: 0.95rem;
+}
+
+.entryMeta {
+  color: #8b949e;
+  font-size: 0.85rem;
+}
+
+.entryDesc {
+  color: #8b949e;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-top: 0.2rem;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skillTag {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  cursor: default;
+  transition: background 0.2s;
+}
+
+.skillTag:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.awards {
+  list-style: none;
+  padding: 0;
+}
+
+.awards li {
+  color: #c9d1d9;
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+  padding-left: 0.5rem;
+  border-left: 2px solid var(--accent-color);
+  margin-left: 0.25rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 1200px) {
+  .container {
+    display: block;
+  }
+  .codePanel {
+    border-right: none;
+    margin-bottom: 2rem;
+    padding-right: 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .codePanel {
+    font-size: 0.8rem;
+    line-height: 1.4rem;
+  }
+  .header h1 {
+    font-size: 1.5rem;
+  }
+  .resumeCard {
+    padding: 1.25rem;
+  }
+}

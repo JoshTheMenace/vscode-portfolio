@@ -121,6 +121,11 @@ export async function getStaticProps() {
 
   let repos = await repoRes.json();
 
+  // If the API response is not an array (e.g. rate limited), default to empty
+  if (!Array.isArray(repos)) {
+    repos = [];
+  }
+
   // Featured repos to prioritize (from the projects tab)
   const featuredRepoNames = [
     'jarvis',

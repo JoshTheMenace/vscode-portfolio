@@ -31,6 +31,11 @@ const explorerItems = [
     icon: 'js_icon.svg',
   },
   {
+    name: 'resume.json',
+    path: '/resume',
+    icon: 'json_icon.svg',
+  },
+  {
     name: 'github.md',
     path: '/github',
     icon: 'markdown_icon.svg',
